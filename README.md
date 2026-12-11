@@ -1,6 +1,6 @@
 # 工心助教：工程心理学学习智能体
 
-> 公开链接（部署到 GitHub Pages 后填写）：待部署  
+> 公开链接：https://use-epy.github.io/hw3/  
 > 项目码：MLC8JU（公开）。前端不包含任何 API key 或下载密钥。
 
 ## 1. 定义（DEFINE）
